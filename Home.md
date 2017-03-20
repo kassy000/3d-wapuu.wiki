@@ -4,7 +4,7 @@
 ## For the 3DCG
 ![3D Wapuu](../images/wapuu_render_1.png)
 ### Low, middle, high, highest quality
-![3D Wapuu](./images/wapuu_wire.png)
+![3D Wapuu](../images/wapuu_wire.png)
 ### Before subdivision process
 ![3D Wapuu](./images/wapuu_subdiv.png)
 
