@@ -9,12 +9,12 @@
 ![3D Wapuu](https://github.com/kassy000/3d-wapuu/blob/master/images/wapuu_subdiv.png)
 
 ## For the 3D Printer
-![3D Wapuu](./images/wapuu_render_2.png)
-![3D Wapuu](./images/wapuu_3d_printer_1.jpg)
-![3D Wapuu](./images/wapuu_3d_printer_2.jpg)
-![3D Wapuu](./images/wapuu_3d_printer_3.jpg)
-![3D Wapuu](./images/wapuu_original.jpg)
-![3D Wapuu](./images/wapuu_trophy.jpg)
+![3D Wapuu](https://github.com/kassy000/3d-wapuu/blob/master/images/wapuu_render_2.png)
+![3D Wapuu](https://github.com/kassy000/3d-wapuu/blob/master/images/wapuu_3d_printer_1.jpg)
+![3D Wapuu](https://github.com/kassy000/3d-wapuu/blob/master/images/wapuu_3d_printer_2.jpg)
+![3D Wapuu](https://github.com/kassy000/3d-wapuu/blob/master/images/wapuu_3d_printer_3.jpg)
+![3D Wapuu](https://github.com/kassy000/3d-wapuu/blob/master/images/wapuu_original.jpg)
+![3D Wapuu](https://github.com/kassy000/3d-wapuu/blob/master/images/wapuu_trophy.jpg)
 
 ## Author, License, Version
 Author : Takeshi Kashihara  
