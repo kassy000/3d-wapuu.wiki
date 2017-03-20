@@ -1,5 +1,3 @@
-# 3D Wapuu
-
 ## [Model Preview](https://github.com/kassy000/3d-wapuu/blob/master/models/for_the_3dcg/mid_quality/stl/wapuu_mid.stl)  
 ## For the 3DCG
 ![3D Wapuu](https://github.com/kassy000/3d-wapuu/blob/master/images/wapuu_render_1.png)
