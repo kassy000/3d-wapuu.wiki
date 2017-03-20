@@ -1,8 +1,8 @@
 # 3D Wapuu
 
-## [Model Preview](./models/for_the_3dcg/mid_quality/stl/wapuu_mid.stl)  
+## [Model Preview](../models/for_the_3dcg/mid_quality/stl/wapuu_mid.stl)  
 ## For the 3DCG
-![3D Wapuu](./images/wapuu_render_1.png)
+![3D Wapuu](../images/wapuu_render_1.png)
 ### Low, middle, high, highest quality
 ![3D Wapuu](./images/wapuu_wire.png)
 ### Before subdivision process
